@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            font-family: sans-serif;
+        }
+         .grid{
+            background-color: #ddd;
+            width: 800px;
+            padding: 10px;
+            margin: auto;
+            margin-top: 10px;
+            display: grid;
+            gap: 5px;
+            grid-template: 1fr 1fr 1fr 1fr/ 1fr 1fr 1fr 1fr;
+         }
+         span{
+            color:rgb(202, 196, 196)
+         }
+         p:first-of-type{
+            font-weight: bold;
+         }
+         .Osama, .Ahmed, .Mo1, .Ezz, .Mo2, .Gamal, .Eman{
+            background-color: white;
+            border-bottom: 2px solid red;
+            padding: 5px;
+            position: relative;
+         }
+         .Shady, .Mahmoud, .Ibrahim{
+            background-color: black;
+            color: white;
+            border-bottom: 2px solid red;
+            padding: 5px;
+            position: relative;
+         }
+         .Osama, .Mahmoud, .Ezz{
+            grid-column:span 2;
+         }
+         .Shady{
+            grid-row:span 3;
+         }
+         .Mo1{
+            grid-row: span 2;
+         }
+         img{
+            position: absolute;
+            right: 5px;
+         }
+    </style>
+</head>
+<body>
+    <div class="grid">
+        <div class="Osama">
+            <h4>Osama Mohamed</h4>
+            <span>Full-stack Developer</span>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eos, sit sapiente iure fugit enim vel eaque, minima a placeat, quod adipisci reprehenderit voluptatibus reiciendis impedit magni aliquid corrupti itaque porro!</p>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quod quasi eveniet asperiores a architecto nihil aliquam quas cumque sapiente quos facilis fuga, fugit aut saepe sint atque distinctio rem quisquam?</p>
+             <img width="15" height="15" src="https://img.icons8.com/glyph-neue/50/EBEBEB/quote-right.png" alt="quote-right"/>
+        </div>
+        <div class="Ahmed">
+            <h4>Ahmed Sayed</h4>
+            <span>IOS Developer</span>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eos, sit sapiente iure fugit enim vel eaque>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quod quasi eveniet asperiores a architecto </p>
+        </div>
+        <div class="Shady">
+            <h4>Shady Nabil</h4>
+            <span>Full-stack Developer</span>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eos, sit sapiente iure fugit enim vel eaque, minima a placeat, quod adipisci reprehenderit voluptatibus reiciendis impedit magni aliquid corrupti itaque porro!</p>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quod quasi eveniet asperiores a architecto nihil aliquam quas cumque sapiente quos facilis fuga, fugit aut saepe sint atque distinctio rem quisquam?</p>
+             <img width="15" height="15" src="https://img.icons8.com/glyph-neue/50/EBEBEB/quote-right.png" alt="quote-right"/>
+        </div>
+        <div class="Mo1">
+            <h4>Mohamed Ibrahim</h4>
+            <span>Full-stack Developer</span>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eos, sit sapiente iure fugit enim vel eaque</p>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quod quasi eveniet asperiores a architecto nihil aliquam quas cumque sapiente quos facilis fuga, fugit aut saepe sint atque distinctio rem quisquam?</p>
+             <img width="15" height="15" src="https://img.icons8.com/glyph-neue/50/EBEBEB/quote-right.png" alt="quote-right"/>
+        </div>
+        <div class="Mahmoud">
+            <h4>Mahmoud Mohamed</h4>
+            <span>Full-stack Developer</span>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eos, sit sapiente iure fugit enim vel eaque, minima a placeat, quod adipisci reprehenderit voluptatibus reiciendis impedit magni aliquid corrupti itaque porro!</p>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quod quasi eveniet asperiores a architecto nihil aliquam quas cumque sapiente quos facilis fuga, fugit aut saepe sint atque distinctio rem quisquam?</p>
+             <img width="15" height="15" src="https://img.icons8.com/glyph-neue/50/EBEBEB/quote-right.png" alt="quote-right"/>
+        </div>
+        <div class="Ezz">
+            <h4>Ezz Eldin</h4>
+            <span>Full-stack Developer</span>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eos, sit sapiente iure fugit enim vel eaque, minima a placeat, quod adipisci reprehenderit voluptatibus reiciendis impedit magni aliquid corrupti itaque porro!</p>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quod quasi eveniet asperiores a architecto nihil aliquam quas cumque sapiente quos facilis fuga, fugit aut saepe sint atque distinctio rem quisquam?</p>
+             <img width="15" height="15" src="https://img.icons8.com/glyph-neue/50/EBEBEB/quote-right.png" alt="quote-right"/>
+        </div>
+        <div class="Mo2">
+            <h4>Mohamed Sayed</h4>
+            <span>Full-stack Developer</span>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quod quasi eveniet  </p>
+             <img width="15" height="15" src="https://img.icons8.com/glyph-neue/50/EBEBEB/quote-right.png" alt="quote-right"/>
+        </div>
+        <div class="Ibrahim">
+            <h4>Ibrahim Sayed</h4>
+            <span>Full-stack Developer</span>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quod quasi eveniet  </p>
+             <img width="15" height="15" src="https://img.icons8.com/glyph-neue/50/EBEBEB/quote-right.png" alt="quote-right"/>
+        </div>
+        <div class="Gamal">
+            <h4>Gamal Sayed</h4>
+            <span>Full-stack Developer</span>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. </p>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quod quasi eveniet </p>
+             <img width="15" height="15" src="https://img.icons8.com/glyph-neue/50/EBEBEB/quote-right.png" alt="quote-right"/>
+        </div>
+        <div class="Eman">
+            <h4>Eman Sayed</h4>
+            <span>Full-stack Developer</span>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quod quasi eveniet</p>
+            <img width="15" height="15" src="https://img.icons8.com/glyph-neue/50/EBEBEB/quote-right.png" alt="quote-right"/>
+        </div>
+    </div>
+</body>
+</html>

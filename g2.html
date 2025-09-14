@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style>
+        *{
+            padding: 10px;
+            color: white;
+            font-family: sans-serif;
+        }
+        div{
+            display:grid;
+            height: 700px;
+            grid-template-areas: "h h h h h" "s s s s a" "s s s s a" "s s s s a" "s s s s a" "s s s s a" "f f f f f";
+        }
+        header{
+            grid-area: h;
+            background-color: blue;
+        }
+        section{
+            grid-area: s;
+            background-color: orange;
+        }
+        aside{
+            grid-area: a;
+            background-color: gray;
+        }
+        footer{
+            grid-area: f;
+            background-color: green;
+        }
+         header::before{
+            content: "Header";
+        }
+        section::before{
+            content: "Section";
+        }
+        aside::before{
+            content: "Aside";
+        }
+        footer::before{
+            content: "Footer";
+        }
+     </style>
+</head>
+<body>
+    <div>
+        <header></header>
+        <section></section>
+        <aside></aside>
+        <footer></footer>
+    </div>
+</body>
+</html>
+    

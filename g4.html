@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .grid{
+            background-color: #ddd;
+            padding: 10px;
+            width: 800px;
+            height: 400px;
+            margin: auto;
+            margin-top: 10px;
+            display: grid;
+            gap:10px;
+            grid-template-areas: "eight eight eight eight eight eight" 
+                                 "two two two two three three"
+                                 "four four five five five five"
+                                 "six six five five five five"
+                                 "seven seven five five five five"
+                                 "one one one one one one  "
+                                 ;
+        }
+        div div{
+            background-color: blue;
+            color: white;
+            font-family: sans-serif;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .one{
+            grid-area: one;
+        }
+         .two{
+            grid-area: two;
+        }
+         .three{
+            grid-area: three;
+        }
+         .four{
+            grid-area: four;
+        }
+         .five{
+            grid-area: five;
+        }
+
+         .six{
+            grid-area: six;
+        }
+         .seven{
+            grid-area: seven;
+        }
+         .eight{
+            grid-area: eight;
+        }
+    </style>
+</head>
+<body>
+    <div class="grid">
+        <div class="one">1</div>
+        <div class="two">2</div>
+        <div class="three">3</div>
+        <div class="four">4</div>
+        <div class="five">5</div>
+        <div class="six">6</div>
+        <div class="seven">7</div>
+        <div class="eight">8</div>
+    </div>
+</body>
+</html>
